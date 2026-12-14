@@ -135,7 +135,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const CALENDAR_ID = "dolphin.kden@gmail.com";
     const SCHOOL_CALENDAR_ID = "f6c70c75c77b7dbe2af2320f595ceb5c787024238c5be9db11476e9bc8f6f223@group.calendar.google.com";
     const API_KEY = "AIzaSyBIwrZ7LnEPCEGs5CM_Pq61YtGZ3jHVQHY";
-    const CACHE_KEY = "availability_schedule_cache_v3";
+    const CACHE_KEY = "availability_schedule_cache_v4";
 
     function pad(n) { return String(n).padStart(2, "0"); }
     function formatDateKey(y, m, d) { return `${y}-${pad(m + 1)}-${pad(d)}`; }
