@@ -623,7 +623,7 @@ document.addEventListener("DOMContentLoaded", () => {
             }
 
             const summary = (item.summary || "").trim().toLowerCase();
-            const isStarbucks = summary.includes("starbucks shift") || summary.includes("starbucks") || summary.includes("work");
+            const isStarbucks = summary === "starbucks shift";
             const isSchool = summary.includes("school") || (item.organizer && item.organizer.email && item.organizer.email.includes("school"));
             const isCalendarBlock = summary.includes("calendar block");
             const isUnavailable = isCalendarBlock || summary.includes("unavailable");
